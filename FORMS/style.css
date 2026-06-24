@@ -1,0 +1,27 @@
+body{
+
+    font-family: Arial, sans-serif;
+
+    margin:40px;
+
+}
+
+h2{
+
+    font-size:40px;
+
+}
+
+input,
+select,
+textarea{
+
+    padding:8px;
+
+}
+
+#heading{
+    text-align: center;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
